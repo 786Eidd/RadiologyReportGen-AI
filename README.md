@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 RadiologyReportGen-AI
 
 <p align="center">
@@ -267,3 +268,7 @@ Dr. Ahmad Raza Shahid, family, mentors, and the FAST NUCES community.
 > _This repository is based on the MS Thesis: "A Hybrid Approach for Automated Radiology Report Generation and Summarization using Vision Transformers and Language Models", 2024._
 
 ---
+=======
+# RadiologyReportGen-AI
+A Hybrid Approach for Automated Radiology Report Generation and Summarization using Vision Transformers and Language Models
+>>>>>>> cb4a890ce622165e0266b9e5d841b49e6dab694e
