@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🚀 RadiologyReportGen-AI
 
 <p align="center">
@@ -11,7 +10,7 @@
 ---
 
 > _"A Hybrid Approach for Automated Radiology Report Generation and Summarization using Vision Transformers and Language Models"_  
-> <sup>By <b>Eid Muhammad</b> | Supervised by Dr. Ejaz Ahmed | FAST NUCES Islamabad, 2024</sup>
+> <sup>By <b>Eid Muhammad</b> | Supervised by Dr. Ejaz Ahmed | NUST Islamabad, 2024</sup>
 > 
 
 ---
@@ -257,18 +256,14 @@ _See the thesis for full methodology, extended results, and complete reference l
 
 **Author:**
 Eid Muhammad
-MS Data Science, FAST NUCES Islamabad
+MS Data Science, NUST Islamabad
 _Supervisor: Dr. Ejaz Ahmed_
 
 **Acknowledgements:**
-Dr. Ahmad Raza Shahid, family, mentors, and the FAST NUCES community.
+Dr. Ahmad Raza Shahid, family, mentors, and the NUST community.
 
 
 
 > _This repository is based on the MS Thesis: "A Hybrid Approach for Automated Radiology Report Generation and Summarization using Vision Transformers and Language Models", 2024._
 
 ---
-=======
-# RadiologyReportGen-AI
-A Hybrid Approach for Automated Radiology Report Generation and Summarization using Vision Transformers and Language Models
->>>>>>> cb4a890ce622165e0266b9e5d841b49e6dab694e
